@@ -1,0 +1,2514 @@
+﻿{
+    "plugin":  "StickkyDose",
+    "theme":  "purple",
+    "presets":  [
+                    {
+                        "id":  "c_major",
+                        "name":  "C major",
+                        "root":  "C",
+                        "root_pc":  0,
+                        "scale":  "major",
+                        "allowed_pcs":  [
+                                            0,
+                                            2,
+                                            4,
+                                            5,
+                                            7,
+                                            9,
+                                            11
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c_natural_minor",
+                        "name":  "C natural minor",
+                        "root":  "C",
+                        "root_pc":  0,
+                        "scale":  "natural_minor",
+                        "allowed_pcs":  [
+                                            0,
+                                            2,
+                                            3,
+                                            5,
+                                            7,
+                                            8,
+                                            10
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c_harmonic_minor",
+                        "name":  "C harmonic minor",
+                        "root":  "C",
+                        "root_pc":  0,
+                        "scale":  "harmonic_minor",
+                        "allowed_pcs":  [
+                                            0,
+                                            2,
+                                            3,
+                                            5,
+                                            7,
+                                            8,
+                                            11
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c_melodic_minor",
+                        "name":  "C melodic minor",
+                        "root":  "C",
+                        "root_pc":  0,
+                        "scale":  "melodic_minor",
+                        "allowed_pcs":  [
+                                            0,
+                                            2,
+                                            3,
+                                            5,
+                                            7,
+                                            9,
+                                            11
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c_dorian",
+                        "name":  "C dorian",
+                        "root":  "C",
+                        "root_pc":  0,
+                        "scale":  "dorian",
+                        "allowed_pcs":  [
+                                            0,
+                                            2,
+                                            3,
+                                            5,
+                                            7,
+                                            9,
+                                            10
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c_phrygian",
+                        "name":  "C phrygian",
+                        "root":  "C",
+                        "root_pc":  0,
+                        "scale":  "phrygian",
+                        "allowed_pcs":  [
+                                            0,
+                                            1,
+                                            3,
+                                            5,
+                                            7,
+                                            8,
+                                            10
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c_mixolydian",
+                        "name":  "C mixolydian",
+                        "root":  "C",
+                        "root_pc":  0,
+                        "scale":  "mixolydian",
+                        "allowed_pcs":  [
+                                            0,
+                                            2,
+                                            4,
+                                            5,
+                                            7,
+                                            9,
+                                            10
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c_pentatonic_major",
+                        "name":  "C pentatonic major",
+                        "root":  "C",
+                        "root_pc":  0,
+                        "scale":  "pentatonic_major",
+                        "allowed_pcs":  [
+                                            0,
+                                            2,
+                                            4,
+                                            7,
+                                            9
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c_pentatonic_minor",
+                        "name":  "C pentatonic minor",
+                        "root":  "C",
+                        "root_pc":  0,
+                        "scale":  "pentatonic_minor",
+                        "allowed_pcs":  [
+                                            0,
+                                            3,
+                                            5,
+                                            7,
+                                            10
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c_blues",
+                        "name":  "C blues",
+                        "root":  "C",
+                        "root_pc":  0,
+                        "scale":  "blues",
+                        "allowed_pcs":  [
+                                            0,
+                                            3,
+                                            5,
+                                            6,
+                                            7,
+                                            10
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c_chromatic",
+                        "name":  "C chromatic",
+                        "root":  "C",
+                        "root_pc":  0,
+                        "scale":  "chromatic",
+                        "allowed_pcs":  [
+                                            0,
+                                            1,
+                                            2,
+                                            3,
+                                            4,
+                                            5,
+                                            6,
+                                            7,
+                                            8,
+                                            9,
+                                            10,
+                                            11
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c#_major",
+                        "name":  "C# major",
+                        "root":  "C#",
+                        "root_pc":  1,
+                        "scale":  "major",
+                        "allowed_pcs":  [
+                                            1,
+                                            3,
+                                            5,
+                                            6,
+                                            8,
+                                            10,
+                                            0
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c#_natural_minor",
+                        "name":  "C# natural minor",
+                        "root":  "C#",
+                        "root_pc":  1,
+                        "scale":  "natural_minor",
+                        "allowed_pcs":  [
+                                            1,
+                                            3,
+                                            4,
+                                            6,
+                                            8,
+                                            9,
+                                            11
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c#_harmonic_minor",
+                        "name":  "C# harmonic minor",
+                        "root":  "C#",
+                        "root_pc":  1,
+                        "scale":  "harmonic_minor",
+                        "allowed_pcs":  [
+                                            1,
+                                            3,
+                                            4,
+                                            6,
+                                            8,
+                                            9,
+                                            0
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c#_melodic_minor",
+                        "name":  "C# melodic minor",
+                        "root":  "C#",
+                        "root_pc":  1,
+                        "scale":  "melodic_minor",
+                        "allowed_pcs":  [
+                                            1,
+                                            3,
+                                            4,
+                                            6,
+                                            8,
+                                            10,
+                                            0
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c#_dorian",
+                        "name":  "C# dorian",
+                        "root":  "C#",
+                        "root_pc":  1,
+                        "scale":  "dorian",
+                        "allowed_pcs":  [
+                                            1,
+                                            3,
+                                            4,
+                                            6,
+                                            8,
+                                            10,
+                                            11
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c#_phrygian",
+                        "name":  "C# phrygian",
+                        "root":  "C#",
+                        "root_pc":  1,
+                        "scale":  "phrygian",
+                        "allowed_pcs":  [
+                                            1,
+                                            2,
+                                            4,
+                                            6,
+                                            8,
+                                            9,
+                                            11
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c#_mixolydian",
+                        "name":  "C# mixolydian",
+                        "root":  "C#",
+                        "root_pc":  1,
+                        "scale":  "mixolydian",
+                        "allowed_pcs":  [
+                                            1,
+                                            3,
+                                            5,
+                                            6,
+                                            8,
+                                            10,
+                                            11
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c#_pentatonic_major",
+                        "name":  "C# pentatonic major",
+                        "root":  "C#",
+                        "root_pc":  1,
+                        "scale":  "pentatonic_major",
+                        "allowed_pcs":  [
+                                            1,
+                                            3,
+                                            5,
+                                            8,
+                                            10
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c#_pentatonic_minor",
+                        "name":  "C# pentatonic minor",
+                        "root":  "C#",
+                        "root_pc":  1,
+                        "scale":  "pentatonic_minor",
+                        "allowed_pcs":  [
+                                            1,
+                                            4,
+                                            6,
+                                            8,
+                                            11
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c#_blues",
+                        "name":  "C# blues",
+                        "root":  "C#",
+                        "root_pc":  1,
+                        "scale":  "blues",
+                        "allowed_pcs":  [
+                                            1,
+                                            4,
+                                            6,
+                                            7,
+                                            8,
+                                            11
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "c#_chromatic",
+                        "name":  "C# chromatic",
+                        "root":  "C#",
+                        "root_pc":  1,
+                        "scale":  "chromatic",
+                        "allowed_pcs":  [
+                                            1,
+                                            2,
+                                            3,
+                                            4,
+                                            5,
+                                            6,
+                                            7,
+                                            8,
+                                            9,
+                                            10,
+                                            11,
+                                            0
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d_major",
+                        "name":  "D major",
+                        "root":  "D",
+                        "root_pc":  2,
+                        "scale":  "major",
+                        "allowed_pcs":  [
+                                            2,
+                                            4,
+                                            6,
+                                            7,
+                                            9,
+                                            11,
+                                            1
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d_natural_minor",
+                        "name":  "D natural minor",
+                        "root":  "D",
+                        "root_pc":  2,
+                        "scale":  "natural_minor",
+                        "allowed_pcs":  [
+                                            2,
+                                            4,
+                                            5,
+                                            7,
+                                            9,
+                                            10,
+                                            0
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d_harmonic_minor",
+                        "name":  "D harmonic minor",
+                        "root":  "D",
+                        "root_pc":  2,
+                        "scale":  "harmonic_minor",
+                        "allowed_pcs":  [
+                                            2,
+                                            4,
+                                            5,
+                                            7,
+                                            9,
+                                            10,
+                                            1
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d_melodic_minor",
+                        "name":  "D melodic minor",
+                        "root":  "D",
+                        "root_pc":  2,
+                        "scale":  "melodic_minor",
+                        "allowed_pcs":  [
+                                            2,
+                                            4,
+                                            5,
+                                            7,
+                                            9,
+                                            11,
+                                            1
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d_dorian",
+                        "name":  "D dorian",
+                        "root":  "D",
+                        "root_pc":  2,
+                        "scale":  "dorian",
+                        "allowed_pcs":  [
+                                            2,
+                                            4,
+                                            5,
+                                            7,
+                                            9,
+                                            11,
+                                            0
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d_phrygian",
+                        "name":  "D phrygian",
+                        "root":  "D",
+                        "root_pc":  2,
+                        "scale":  "phrygian",
+                        "allowed_pcs":  [
+                                            2,
+                                            3,
+                                            5,
+                                            7,
+                                            9,
+                                            10,
+                                            0
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d_mixolydian",
+                        "name":  "D mixolydian",
+                        "root":  "D",
+                        "root_pc":  2,
+                        "scale":  "mixolydian",
+                        "allowed_pcs":  [
+                                            2,
+                                            4,
+                                            6,
+                                            7,
+                                            9,
+                                            11,
+                                            0
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d_pentatonic_major",
+                        "name":  "D pentatonic major",
+                        "root":  "D",
+                        "root_pc":  2,
+                        "scale":  "pentatonic_major",
+                        "allowed_pcs":  [
+                                            2,
+                                            4,
+                                            6,
+                                            9,
+                                            11
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d_pentatonic_minor",
+                        "name":  "D pentatonic minor",
+                        "root":  "D",
+                        "root_pc":  2,
+                        "scale":  "pentatonic_minor",
+                        "allowed_pcs":  [
+                                            2,
+                                            5,
+                                            7,
+                                            9,
+                                            0
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d_blues",
+                        "name":  "D blues",
+                        "root":  "D",
+                        "root_pc":  2,
+                        "scale":  "blues",
+                        "allowed_pcs":  [
+                                            2,
+                                            5,
+                                            7,
+                                            8,
+                                            9,
+                                            0
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d_chromatic",
+                        "name":  "D chromatic",
+                        "root":  "D",
+                        "root_pc":  2,
+                        "scale":  "chromatic",
+                        "allowed_pcs":  [
+                                            2,
+                                            3,
+                                            4,
+                                            5,
+                                            6,
+                                            7,
+                                            8,
+                                            9,
+                                            10,
+                                            11,
+                                            0,
+                                            1
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d#_major",
+                        "name":  "D# major",
+                        "root":  "D#",
+                        "root_pc":  3,
+                        "scale":  "major",
+                        "allowed_pcs":  [
+                                            3,
+                                            5,
+                                            7,
+                                            8,
+                                            10,
+                                            0,
+                                            2
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d#_natural_minor",
+                        "name":  "D# natural minor",
+                        "root":  "D#",
+                        "root_pc":  3,
+                        "scale":  "natural_minor",
+                        "allowed_pcs":  [
+                                            3,
+                                            5,
+                                            6,
+                                            8,
+                                            10,
+                                            11,
+                                            1
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d#_harmonic_minor",
+                        "name":  "D# harmonic minor",
+                        "root":  "D#",
+                        "root_pc":  3,
+                        "scale":  "harmonic_minor",
+                        "allowed_pcs":  [
+                                            3,
+                                            5,
+                                            6,
+                                            8,
+                                            10,
+                                            11,
+                                            2
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d#_melodic_minor",
+                        "name":  "D# melodic minor",
+                        "root":  "D#",
+                        "root_pc":  3,
+                        "scale":  "melodic_minor",
+                        "allowed_pcs":  [
+                                            3,
+                                            5,
+                                            6,
+                                            8,
+                                            10,
+                                            0,
+                                            2
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d#_dorian",
+                        "name":  "D# dorian",
+                        "root":  "D#",
+                        "root_pc":  3,
+                        "scale":  "dorian",
+                        "allowed_pcs":  [
+                                            3,
+                                            5,
+                                            6,
+                                            8,
+                                            10,
+                                            0,
+                                            1
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d#_phrygian",
+                        "name":  "D# phrygian",
+                        "root":  "D#",
+                        "root_pc":  3,
+                        "scale":  "phrygian",
+                        "allowed_pcs":  [
+                                            3,
+                                            4,
+                                            6,
+                                            8,
+                                            10,
+                                            11,
+                                            1
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d#_mixolydian",
+                        "name":  "D# mixolydian",
+                        "root":  "D#",
+                        "root_pc":  3,
+                        "scale":  "mixolydian",
+                        "allowed_pcs":  [
+                                            3,
+                                            5,
+                                            7,
+                                            8,
+                                            10,
+                                            0,
+                                            1
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d#_pentatonic_major",
+                        "name":  "D# pentatonic major",
+                        "root":  "D#",
+                        "root_pc":  3,
+                        "scale":  "pentatonic_major",
+                        "allowed_pcs":  [
+                                            3,
+                                            5,
+                                            7,
+                                            10,
+                                            0
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d#_pentatonic_minor",
+                        "name":  "D# pentatonic minor",
+                        "root":  "D#",
+                        "root_pc":  3,
+                        "scale":  "pentatonic_minor",
+                        "allowed_pcs":  [
+                                            3,
+                                            6,
+                                            8,
+                                            10,
+                                            1
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d#_blues",
+                        "name":  "D# blues",
+                        "root":  "D#",
+                        "root_pc":  3,
+                        "scale":  "blues",
+                        "allowed_pcs":  [
+                                            3,
+                                            6,
+                                            8,
+                                            9,
+                                            10,
+                                            1
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "d#_chromatic",
+                        "name":  "D# chromatic",
+                        "root":  "D#",
+                        "root_pc":  3,
+                        "scale":  "chromatic",
+                        "allowed_pcs":  [
+                                            3,
+                                            4,
+                                            5,
+                                            6,
+                                            7,
+                                            8,
+                                            9,
+                                            10,
+                                            11,
+                                            0,
+                                            1,
+                                            2
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "e_major",
+                        "name":  "E major",
+                        "root":  "E",
+                        "root_pc":  4,
+                        "scale":  "major",
+                        "allowed_pcs":  [
+                                            4,
+                                            6,
+                                            8,
+                                            9,
+                                            11,
+                                            1,
+                                            3
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "e_natural_minor",
+                        "name":  "E natural minor",
+                        "root":  "E",
+                        "root_pc":  4,
+                        "scale":  "natural_minor",
+                        "allowed_pcs":  [
+                                            4,
+                                            6,
+                                            7,
+                                            9,
+                                            11,
+                                            0,
+                                            2
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "e_harmonic_minor",
+                        "name":  "E harmonic minor",
+                        "root":  "E",
+                        "root_pc":  4,
+                        "scale":  "harmonic_minor",
+                        "allowed_pcs":  [
+                                            4,
+                                            6,
+                                            7,
+                                            9,
+                                            11,
+                                            0,
+                                            3
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "e_melodic_minor",
+                        "name":  "E melodic minor",
+                        "root":  "E",
+                        "root_pc":  4,
+                        "scale":  "melodic_minor",
+                        "allowed_pcs":  [
+                                            4,
+                                            6,
+                                            7,
+                                            9,
+                                            11,
+                                            1,
+                                            3
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "e_dorian",
+                        "name":  "E dorian",
+                        "root":  "E",
+                        "root_pc":  4,
+                        "scale":  "dorian",
+                        "allowed_pcs":  [
+                                            4,
+                                            6,
+                                            7,
+                                            9,
+                                            11,
+                                            1,
+                                            2
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "e_phrygian",
+                        "name":  "E phrygian",
+                        "root":  "E",
+                        "root_pc":  4,
+                        "scale":  "phrygian",
+                        "allowed_pcs":  [
+                                            4,
+                                            5,
+                                            7,
+                                            9,
+                                            11,
+                                            0,
+                                            2
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "e_mixolydian",
+                        "name":  "E mixolydian",
+                        "root":  "E",
+                        "root_pc":  4,
+                        "scale":  "mixolydian",
+                        "allowed_pcs":  [
+                                            4,
+                                            6,
+                                            8,
+                                            9,
+                                            11,
+                                            1,
+                                            2
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "e_pentatonic_major",
+                        "name":  "E pentatonic major",
+                        "root":  "E",
+                        "root_pc":  4,
+                        "scale":  "pentatonic_major",
+                        "allowed_pcs":  [
+                                            4,
+                                            6,
+                                            8,
+                                            11,
+                                            1
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "e_pentatonic_minor",
+                        "name":  "E pentatonic minor",
+                        "root":  "E",
+                        "root_pc":  4,
+                        "scale":  "pentatonic_minor",
+                        "allowed_pcs":  [
+                                            4,
+                                            7,
+                                            9,
+                                            11,
+                                            2
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "e_blues",
+                        "name":  "E blues",
+                        "root":  "E",
+                        "root_pc":  4,
+                        "scale":  "blues",
+                        "allowed_pcs":  [
+                                            4,
+                                            7,
+                                            9,
+                                            10,
+                                            11,
+                                            2
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "e_chromatic",
+                        "name":  "E chromatic",
+                        "root":  "E",
+                        "root_pc":  4,
+                        "scale":  "chromatic",
+                        "allowed_pcs":  [
+                                            4,
+                                            5,
+                                            6,
+                                            7,
+                                            8,
+                                            9,
+                                            10,
+                                            11,
+                                            0,
+                                            1,
+                                            2,
+                                            3
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f_major",
+                        "name":  "F major",
+                        "root":  "F",
+                        "root_pc":  5,
+                        "scale":  "major",
+                        "allowed_pcs":  [
+                                            5,
+                                            7,
+                                            9,
+                                            10,
+                                            0,
+                                            2,
+                                            4
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f_natural_minor",
+                        "name":  "F natural minor",
+                        "root":  "F",
+                        "root_pc":  5,
+                        "scale":  "natural_minor",
+                        "allowed_pcs":  [
+                                            5,
+                                            7,
+                                            8,
+                                            10,
+                                            0,
+                                            1,
+                                            3
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f_harmonic_minor",
+                        "name":  "F harmonic minor",
+                        "root":  "F",
+                        "root_pc":  5,
+                        "scale":  "harmonic_minor",
+                        "allowed_pcs":  [
+                                            5,
+                                            7,
+                                            8,
+                                            10,
+                                            0,
+                                            1,
+                                            4
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f_melodic_minor",
+                        "name":  "F melodic minor",
+                        "root":  "F",
+                        "root_pc":  5,
+                        "scale":  "melodic_minor",
+                        "allowed_pcs":  [
+                                            5,
+                                            7,
+                                            8,
+                                            10,
+                                            0,
+                                            2,
+                                            4
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f_dorian",
+                        "name":  "F dorian",
+                        "root":  "F",
+                        "root_pc":  5,
+                        "scale":  "dorian",
+                        "allowed_pcs":  [
+                                            5,
+                                            7,
+                                            8,
+                                            10,
+                                            0,
+                                            2,
+                                            3
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f_phrygian",
+                        "name":  "F phrygian",
+                        "root":  "F",
+                        "root_pc":  5,
+                        "scale":  "phrygian",
+                        "allowed_pcs":  [
+                                            5,
+                                            6,
+                                            8,
+                                            10,
+                                            0,
+                                            1,
+                                            3
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f_mixolydian",
+                        "name":  "F mixolydian",
+                        "root":  "F",
+                        "root_pc":  5,
+                        "scale":  "mixolydian",
+                        "allowed_pcs":  [
+                                            5,
+                                            7,
+                                            9,
+                                            10,
+                                            0,
+                                            2,
+                                            3
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f_pentatonic_major",
+                        "name":  "F pentatonic major",
+                        "root":  "F",
+                        "root_pc":  5,
+                        "scale":  "pentatonic_major",
+                        "allowed_pcs":  [
+                                            5,
+                                            7,
+                                            9,
+                                            0,
+                                            2
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f_pentatonic_minor",
+                        "name":  "F pentatonic minor",
+                        "root":  "F",
+                        "root_pc":  5,
+                        "scale":  "pentatonic_minor",
+                        "allowed_pcs":  [
+                                            5,
+                                            8,
+                                            10,
+                                            0,
+                                            3
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f_blues",
+                        "name":  "F blues",
+                        "root":  "F",
+                        "root_pc":  5,
+                        "scale":  "blues",
+                        "allowed_pcs":  [
+                                            5,
+                                            8,
+                                            10,
+                                            11,
+                                            0,
+                                            3
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f_chromatic",
+                        "name":  "F chromatic",
+                        "root":  "F",
+                        "root_pc":  5,
+                        "scale":  "chromatic",
+                        "allowed_pcs":  [
+                                            5,
+                                            6,
+                                            7,
+                                            8,
+                                            9,
+                                            10,
+                                            11,
+                                            0,
+                                            1,
+                                            2,
+                                            3,
+                                            4
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f#_major",
+                        "name":  "F# major",
+                        "root":  "F#",
+                        "root_pc":  6,
+                        "scale":  "major",
+                        "allowed_pcs":  [
+                                            6,
+                                            8,
+                                            10,
+                                            11,
+                                            1,
+                                            3,
+                                            5
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f#_natural_minor",
+                        "name":  "F# natural minor",
+                        "root":  "F#",
+                        "root_pc":  6,
+                        "scale":  "natural_minor",
+                        "allowed_pcs":  [
+                                            6,
+                                            8,
+                                            9,
+                                            11,
+                                            1,
+                                            2,
+                                            4
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f#_harmonic_minor",
+                        "name":  "F# harmonic minor",
+                        "root":  "F#",
+                        "root_pc":  6,
+                        "scale":  "harmonic_minor",
+                        "allowed_pcs":  [
+                                            6,
+                                            8,
+                                            9,
+                                            11,
+                                            1,
+                                            2,
+                                            5
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f#_melodic_minor",
+                        "name":  "F# melodic minor",
+                        "root":  "F#",
+                        "root_pc":  6,
+                        "scale":  "melodic_minor",
+                        "allowed_pcs":  [
+                                            6,
+                                            8,
+                                            9,
+                                            11,
+                                            1,
+                                            3,
+                                            5
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f#_dorian",
+                        "name":  "F# dorian",
+                        "root":  "F#",
+                        "root_pc":  6,
+                        "scale":  "dorian",
+                        "allowed_pcs":  [
+                                            6,
+                                            8,
+                                            9,
+                                            11,
+                                            1,
+                                            3,
+                                            4
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f#_phrygian",
+                        "name":  "F# phrygian",
+                        "root":  "F#",
+                        "root_pc":  6,
+                        "scale":  "phrygian",
+                        "allowed_pcs":  [
+                                            6,
+                                            7,
+                                            9,
+                                            11,
+                                            1,
+                                            2,
+                                            4
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f#_mixolydian",
+                        "name":  "F# mixolydian",
+                        "root":  "F#",
+                        "root_pc":  6,
+                        "scale":  "mixolydian",
+                        "allowed_pcs":  [
+                                            6,
+                                            8,
+                                            10,
+                                            11,
+                                            1,
+                                            3,
+                                            4
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f#_pentatonic_major",
+                        "name":  "F# pentatonic major",
+                        "root":  "F#",
+                        "root_pc":  6,
+                        "scale":  "pentatonic_major",
+                        "allowed_pcs":  [
+                                            6,
+                                            8,
+                                            10,
+                                            1,
+                                            3
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f#_pentatonic_minor",
+                        "name":  "F# pentatonic minor",
+                        "root":  "F#",
+                        "root_pc":  6,
+                        "scale":  "pentatonic_minor",
+                        "allowed_pcs":  [
+                                            6,
+                                            9,
+                                            11,
+                                            1,
+                                            4
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f#_blues",
+                        "name":  "F# blues",
+                        "root":  "F#",
+                        "root_pc":  6,
+                        "scale":  "blues",
+                        "allowed_pcs":  [
+                                            6,
+                                            9,
+                                            11,
+                                            0,
+                                            1,
+                                            4
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "f#_chromatic",
+                        "name":  "F# chromatic",
+                        "root":  "F#",
+                        "root_pc":  6,
+                        "scale":  "chromatic",
+                        "allowed_pcs":  [
+                                            6,
+                                            7,
+                                            8,
+                                            9,
+                                            10,
+                                            11,
+                                            0,
+                                            1,
+                                            2,
+                                            3,
+                                            4,
+                                            5
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g_major",
+                        "name":  "G major",
+                        "root":  "G",
+                        "root_pc":  7,
+                        "scale":  "major",
+                        "allowed_pcs":  [
+                                            7,
+                                            9,
+                                            11,
+                                            0,
+                                            2,
+                                            4,
+                                            6
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g_natural_minor",
+                        "name":  "G natural minor",
+                        "root":  "G",
+                        "root_pc":  7,
+                        "scale":  "natural_minor",
+                        "allowed_pcs":  [
+                                            7,
+                                            9,
+                                            10,
+                                            0,
+                                            2,
+                                            3,
+                                            5
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g_harmonic_minor",
+                        "name":  "G harmonic minor",
+                        "root":  "G",
+                        "root_pc":  7,
+                        "scale":  "harmonic_minor",
+                        "allowed_pcs":  [
+                                            7,
+                                            9,
+                                            10,
+                                            0,
+                                            2,
+                                            3,
+                                            6
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g_melodic_minor",
+                        "name":  "G melodic minor",
+                        "root":  "G",
+                        "root_pc":  7,
+                        "scale":  "melodic_minor",
+                        "allowed_pcs":  [
+                                            7,
+                                            9,
+                                            10,
+                                            0,
+                                            2,
+                                            4,
+                                            6
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g_dorian",
+                        "name":  "G dorian",
+                        "root":  "G",
+                        "root_pc":  7,
+                        "scale":  "dorian",
+                        "allowed_pcs":  [
+                                            7,
+                                            9,
+                                            10,
+                                            0,
+                                            2,
+                                            4,
+                                            5
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g_phrygian",
+                        "name":  "G phrygian",
+                        "root":  "G",
+                        "root_pc":  7,
+                        "scale":  "phrygian",
+                        "allowed_pcs":  [
+                                            7,
+                                            8,
+                                            10,
+                                            0,
+                                            2,
+                                            3,
+                                            5
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g_mixolydian",
+                        "name":  "G mixolydian",
+                        "root":  "G",
+                        "root_pc":  7,
+                        "scale":  "mixolydian",
+                        "allowed_pcs":  [
+                                            7,
+                                            9,
+                                            11,
+                                            0,
+                                            2,
+                                            4,
+                                            5
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g_pentatonic_major",
+                        "name":  "G pentatonic major",
+                        "root":  "G",
+                        "root_pc":  7,
+                        "scale":  "pentatonic_major",
+                        "allowed_pcs":  [
+                                            7,
+                                            9,
+                                            11,
+                                            2,
+                                            4
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g_pentatonic_minor",
+                        "name":  "G pentatonic minor",
+                        "root":  "G",
+                        "root_pc":  7,
+                        "scale":  "pentatonic_minor",
+                        "allowed_pcs":  [
+                                            7,
+                                            10,
+                                            0,
+                                            2,
+                                            5
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g_blues",
+                        "name":  "G blues",
+                        "root":  "G",
+                        "root_pc":  7,
+                        "scale":  "blues",
+                        "allowed_pcs":  [
+                                            7,
+                                            10,
+                                            0,
+                                            1,
+                                            2,
+                                            5
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g_chromatic",
+                        "name":  "G chromatic",
+                        "root":  "G",
+                        "root_pc":  7,
+                        "scale":  "chromatic",
+                        "allowed_pcs":  [
+                                            7,
+                                            8,
+                                            9,
+                                            10,
+                                            11,
+                                            0,
+                                            1,
+                                            2,
+                                            3,
+                                            4,
+                                            5,
+                                            6
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g#_major",
+                        "name":  "G# major",
+                        "root":  "G#",
+                        "root_pc":  8,
+                        "scale":  "major",
+                        "allowed_pcs":  [
+                                            8,
+                                            10,
+                                            0,
+                                            1,
+                                            3,
+                                            5,
+                                            7
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g#_natural_minor",
+                        "name":  "G# natural minor",
+                        "root":  "G#",
+                        "root_pc":  8,
+                        "scale":  "natural_minor",
+                        "allowed_pcs":  [
+                                            8,
+                                            10,
+                                            11,
+                                            1,
+                                            3,
+                                            4,
+                                            6
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g#_harmonic_minor",
+                        "name":  "G# harmonic minor",
+                        "root":  "G#",
+                        "root_pc":  8,
+                        "scale":  "harmonic_minor",
+                        "allowed_pcs":  [
+                                            8,
+                                            10,
+                                            11,
+                                            1,
+                                            3,
+                                            4,
+                                            7
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g#_melodic_minor",
+                        "name":  "G# melodic minor",
+                        "root":  "G#",
+                        "root_pc":  8,
+                        "scale":  "melodic_minor",
+                        "allowed_pcs":  [
+                                            8,
+                                            10,
+                                            11,
+                                            1,
+                                            3,
+                                            5,
+                                            7
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g#_dorian",
+                        "name":  "G# dorian",
+                        "root":  "G#",
+                        "root_pc":  8,
+                        "scale":  "dorian",
+                        "allowed_pcs":  [
+                                            8,
+                                            10,
+                                            11,
+                                            1,
+                                            3,
+                                            5,
+                                            6
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g#_phrygian",
+                        "name":  "G# phrygian",
+                        "root":  "G#",
+                        "root_pc":  8,
+                        "scale":  "phrygian",
+                        "allowed_pcs":  [
+                                            8,
+                                            9,
+                                            11,
+                                            1,
+                                            3,
+                                            4,
+                                            6
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g#_mixolydian",
+                        "name":  "G# mixolydian",
+                        "root":  "G#",
+                        "root_pc":  8,
+                        "scale":  "mixolydian",
+                        "allowed_pcs":  [
+                                            8,
+                                            10,
+                                            0,
+                                            1,
+                                            3,
+                                            5,
+                                            6
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g#_pentatonic_major",
+                        "name":  "G# pentatonic major",
+                        "root":  "G#",
+                        "root_pc":  8,
+                        "scale":  "pentatonic_major",
+                        "allowed_pcs":  [
+                                            8,
+                                            10,
+                                            0,
+                                            3,
+                                            5
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g#_pentatonic_minor",
+                        "name":  "G# pentatonic minor",
+                        "root":  "G#",
+                        "root_pc":  8,
+                        "scale":  "pentatonic_minor",
+                        "allowed_pcs":  [
+                                            8,
+                                            11,
+                                            1,
+                                            3,
+                                            6
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g#_blues",
+                        "name":  "G# blues",
+                        "root":  "G#",
+                        "root_pc":  8,
+                        "scale":  "blues",
+                        "allowed_pcs":  [
+                                            8,
+                                            11,
+                                            1,
+                                            2,
+                                            3,
+                                            6
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "g#_chromatic",
+                        "name":  "G# chromatic",
+                        "root":  "G#",
+                        "root_pc":  8,
+                        "scale":  "chromatic",
+                        "allowed_pcs":  [
+                                            8,
+                                            9,
+                                            10,
+                                            11,
+                                            0,
+                                            1,
+                                            2,
+                                            3,
+                                            4,
+                                            5,
+                                            6,
+                                            7
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a_major",
+                        "name":  "A major",
+                        "root":  "A",
+                        "root_pc":  9,
+                        "scale":  "major",
+                        "allowed_pcs":  [
+                                            9,
+                                            11,
+                                            1,
+                                            2,
+                                            4,
+                                            6,
+                                            8
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a_natural_minor",
+                        "name":  "A natural minor",
+                        "root":  "A",
+                        "root_pc":  9,
+                        "scale":  "natural_minor",
+                        "allowed_pcs":  [
+                                            9,
+                                            11,
+                                            0,
+                                            2,
+                                            4,
+                                            5,
+                                            7
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a_harmonic_minor",
+                        "name":  "A harmonic minor",
+                        "root":  "A",
+                        "root_pc":  9,
+                        "scale":  "harmonic_minor",
+                        "allowed_pcs":  [
+                                            9,
+                                            11,
+                                            0,
+                                            2,
+                                            4,
+                                            5,
+                                            8
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a_melodic_minor",
+                        "name":  "A melodic minor",
+                        "root":  "A",
+                        "root_pc":  9,
+                        "scale":  "melodic_minor",
+                        "allowed_pcs":  [
+                                            9,
+                                            11,
+                                            0,
+                                            2,
+                                            4,
+                                            6,
+                                            8
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a_dorian",
+                        "name":  "A dorian",
+                        "root":  "A",
+                        "root_pc":  9,
+                        "scale":  "dorian",
+                        "allowed_pcs":  [
+                                            9,
+                                            11,
+                                            0,
+                                            2,
+                                            4,
+                                            6,
+                                            7
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a_phrygian",
+                        "name":  "A phrygian",
+                        "root":  "A",
+                        "root_pc":  9,
+                        "scale":  "phrygian",
+                        "allowed_pcs":  [
+                                            9,
+                                            10,
+                                            0,
+                                            2,
+                                            4,
+                                            5,
+                                            7
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a_mixolydian",
+                        "name":  "A mixolydian",
+                        "root":  "A",
+                        "root_pc":  9,
+                        "scale":  "mixolydian",
+                        "allowed_pcs":  [
+                                            9,
+                                            11,
+                                            1,
+                                            2,
+                                            4,
+                                            6,
+                                            7
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a_pentatonic_major",
+                        "name":  "A pentatonic major",
+                        "root":  "A",
+                        "root_pc":  9,
+                        "scale":  "pentatonic_major",
+                        "allowed_pcs":  [
+                                            9,
+                                            11,
+                                            1,
+                                            4,
+                                            6
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a_pentatonic_minor",
+                        "name":  "A pentatonic minor",
+                        "root":  "A",
+                        "root_pc":  9,
+                        "scale":  "pentatonic_minor",
+                        "allowed_pcs":  [
+                                            9,
+                                            0,
+                                            2,
+                                            4,
+                                            7
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a_blues",
+                        "name":  "A blues",
+                        "root":  "A",
+                        "root_pc":  9,
+                        "scale":  "blues",
+                        "allowed_pcs":  [
+                                            9,
+                                            0,
+                                            2,
+                                            3,
+                                            4,
+                                            7
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a_chromatic",
+                        "name":  "A chromatic",
+                        "root":  "A",
+                        "root_pc":  9,
+                        "scale":  "chromatic",
+                        "allowed_pcs":  [
+                                            9,
+                                            10,
+                                            11,
+                                            0,
+                                            1,
+                                            2,
+                                            3,
+                                            4,
+                                            5,
+                                            6,
+                                            7,
+                                            8
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a#_major",
+                        "name":  "A# major",
+                        "root":  "A#",
+                        "root_pc":  10,
+                        "scale":  "major",
+                        "allowed_pcs":  [
+                                            10,
+                                            0,
+                                            2,
+                                            3,
+                                            5,
+                                            7,
+                                            9
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a#_natural_minor",
+                        "name":  "A# natural minor",
+                        "root":  "A#",
+                        "root_pc":  10,
+                        "scale":  "natural_minor",
+                        "allowed_pcs":  [
+                                            10,
+                                            0,
+                                            1,
+                                            3,
+                                            5,
+                                            6,
+                                            8
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a#_harmonic_minor",
+                        "name":  "A# harmonic minor",
+                        "root":  "A#",
+                        "root_pc":  10,
+                        "scale":  "harmonic_minor",
+                        "allowed_pcs":  [
+                                            10,
+                                            0,
+                                            1,
+                                            3,
+                                            5,
+                                            6,
+                                            9
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a#_melodic_minor",
+                        "name":  "A# melodic minor",
+                        "root":  "A#",
+                        "root_pc":  10,
+                        "scale":  "melodic_minor",
+                        "allowed_pcs":  [
+                                            10,
+                                            0,
+                                            1,
+                                            3,
+                                            5,
+                                            7,
+                                            9
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a#_dorian",
+                        "name":  "A# dorian",
+                        "root":  "A#",
+                        "root_pc":  10,
+                        "scale":  "dorian",
+                        "allowed_pcs":  [
+                                            10,
+                                            0,
+                                            1,
+                                            3,
+                                            5,
+                                            7,
+                                            8
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a#_phrygian",
+                        "name":  "A# phrygian",
+                        "root":  "A#",
+                        "root_pc":  10,
+                        "scale":  "phrygian",
+                        "allowed_pcs":  [
+                                            10,
+                                            11,
+                                            1,
+                                            3,
+                                            5,
+                                            6,
+                                            8
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a#_mixolydian",
+                        "name":  "A# mixolydian",
+                        "root":  "A#",
+                        "root_pc":  10,
+                        "scale":  "mixolydian",
+                        "allowed_pcs":  [
+                                            10,
+                                            0,
+                                            2,
+                                            3,
+                                            5,
+                                            7,
+                                            8
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a#_pentatonic_major",
+                        "name":  "A# pentatonic major",
+                        "root":  "A#",
+                        "root_pc":  10,
+                        "scale":  "pentatonic_major",
+                        "allowed_pcs":  [
+                                            10,
+                                            0,
+                                            2,
+                                            5,
+                                            7
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a#_pentatonic_minor",
+                        "name":  "A# pentatonic minor",
+                        "root":  "A#",
+                        "root_pc":  10,
+                        "scale":  "pentatonic_minor",
+                        "allowed_pcs":  [
+                                            10,
+                                            1,
+                                            3,
+                                            5,
+                                            8
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a#_blues",
+                        "name":  "A# blues",
+                        "root":  "A#",
+                        "root_pc":  10,
+                        "scale":  "blues",
+                        "allowed_pcs":  [
+                                            10,
+                                            1,
+                                            3,
+                                            4,
+                                            5,
+                                            8
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "a#_chromatic",
+                        "name":  "A# chromatic",
+                        "root":  "A#",
+                        "root_pc":  10,
+                        "scale":  "chromatic",
+                        "allowed_pcs":  [
+                                            10,
+                                            11,
+                                            0,
+                                            1,
+                                            2,
+                                            3,
+                                            4,
+                                            5,
+                                            6,
+                                            7,
+                                            8,
+                                            9
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "b_major",
+                        "name":  "B major",
+                        "root":  "B",
+                        "root_pc":  11,
+                        "scale":  "major",
+                        "allowed_pcs":  [
+                                            11,
+                                            1,
+                                            3,
+                                            4,
+                                            6,
+                                            8,
+                                            10
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "b_natural_minor",
+                        "name":  "B natural minor",
+                        "root":  "B",
+                        "root_pc":  11,
+                        "scale":  "natural_minor",
+                        "allowed_pcs":  [
+                                            11,
+                                            1,
+                                            2,
+                                            4,
+                                            6,
+                                            7,
+                                            9
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "b_harmonic_minor",
+                        "name":  "B harmonic minor",
+                        "root":  "B",
+                        "root_pc":  11,
+                        "scale":  "harmonic_minor",
+                        "allowed_pcs":  [
+                                            11,
+                                            1,
+                                            2,
+                                            4,
+                                            6,
+                                            7,
+                                            10
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "b_melodic_minor",
+                        "name":  "B melodic minor",
+                        "root":  "B",
+                        "root_pc":  11,
+                        "scale":  "melodic_minor",
+                        "allowed_pcs":  [
+                                            11,
+                                            1,
+                                            2,
+                                            4,
+                                            6,
+                                            8,
+                                            10
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "b_dorian",
+                        "name":  "B dorian",
+                        "root":  "B",
+                        "root_pc":  11,
+                        "scale":  "dorian",
+                        "allowed_pcs":  [
+                                            11,
+                                            1,
+                                            2,
+                                            4,
+                                            6,
+                                            8,
+                                            9
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "b_phrygian",
+                        "name":  "B phrygian",
+                        "root":  "B",
+                        "root_pc":  11,
+                        "scale":  "phrygian",
+                        "allowed_pcs":  [
+                                            11,
+                                            0,
+                                            2,
+                                            4,
+                                            6,
+                                            7,
+                                            9
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "b_mixolydian",
+                        "name":  "B mixolydian",
+                        "root":  "B",
+                        "root_pc":  11,
+                        "scale":  "mixolydian",
+                        "allowed_pcs":  [
+                                            11,
+                                            1,
+                                            3,
+                                            4,
+                                            6,
+                                            8,
+                                            9
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "b_pentatonic_major",
+                        "name":  "B pentatonic major",
+                        "root":  "B",
+                        "root_pc":  11,
+                        "scale":  "pentatonic_major",
+                        "allowed_pcs":  [
+                                            11,
+                                            1,
+                                            3,
+                                            6,
+                                            8
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "b_pentatonic_minor",
+                        "name":  "B pentatonic minor",
+                        "root":  "B",
+                        "root_pc":  11,
+                        "scale":  "pentatonic_minor",
+                        "allowed_pcs":  [
+                                            11,
+                                            2,
+                                            4,
+                                            6,
+                                            9
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "b_blues",
+                        "name":  "B blues",
+                        "root":  "B",
+                        "root_pc":  11,
+                        "scale":  "blues",
+                        "allowed_pcs":  [
+                                            11,
+                                            2,
+                                            4,
+                                            5,
+                                            6,
+                                            9
+                                        ],
+                        "retune_speed":  0.85,
+                        "drive":  0.24,
+                        "mix":  0.95
+                    },
+                    {
+                        "id":  "b_chromatic",
+                        "name":  "B chromatic",
+                        "root":  "B",
+                        "root_pc":  11,
+                        "scale":  "chromatic",
+                        "allowed_pcs":  [
+                                            11,
+                                            0,
+                                            1,
+                                            2,
+                                            3,
+                                            4,
+                                            5,
+                                            6,
+                                            7,
+                                            8,
+                                            9,
+                                            10
+                                        ],
+                        "retune_speed":  0.62,
+                        "drive":  0.14,
+                        "mix":  0.95
+                    }
+                ]
+}
