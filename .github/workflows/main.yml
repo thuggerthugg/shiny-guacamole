@@ -45,7 +45,10 @@ jobs:
           }
 
       - name: Configure CMake (x64)
-        run: cmake -S "%SRC_DIR%" -B build -A x64
+        shell: pwsh
+        run: |
+          $src = if ($env:SRC_DIR) { $env:SRC_DIR } elseif (Test-Path "CMakeLists.txt") { "." } else { "StickkyDose" }
+          cmake -S $src -B build -A x64
 
       - name: Build Release
         run: cmake --build build --config Release --parallel
